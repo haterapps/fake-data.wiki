@@ -306,6 +306,21 @@ return moment().format('LLLL'); // Wednesday, July 09, 2018 10:00 PM
 
 <br />
 
+### Update: 07 Apr. 2019 (>= v2.10.0)
+
+
+**Getting Last Generated Value**
+
+If you want to reuse the last generated value of a field, Fake Data has a dedicated function for that.
+
+```
+return fakeData.getLastGeneratedValue('email');
+```
+
+The above code will return the last generated email address. The function takes as argument the name of any Generator or Field.
+
+
+<br />
 ---
 
 <br />

@@ -146,7 +146,7 @@ fakeData.getGeneratorValue('phone');
 
 If you want to pass extra data to the called Generator, you can use the second argument:
 ```
-fakeData.getGeneratorValue('hate_number_generator', {min: 15, max: 25});
+fakeData.getGeneratorValue('hate_number_generator', {min: 4, max: 20});
 ```
 
 Inside **hate_number_generator** you will receive the passed argument inside the **fdata** variable. In case you don't pass anything, or you call the Generator in a non-programatic way (like when using it to fill a form input), **fdata** will be **null**.
@@ -164,7 +164,7 @@ var random_number = Math.floor(Math.random() * (max - min + 1)) + min;
 return random_number;
 ```
 
-The above example will generate a random number between 1 and 10 when called directly, or between 15 and 25 if using the given example above.
+The above example will generate a random number between 1 and 10 when called directly, or between 4 and 20 if using the given example above.
 
 **fakeData.getGeneratorValue(name [, data = null])** will return **null** if the Generator does not exist.
 

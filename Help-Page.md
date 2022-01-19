@@ -41,7 +41,7 @@ Charles hates you!
 ...
 ```
 
-For a complete list of methods that you can use with the **faker** object, refer to [Marak's faker.js library](https://github.com/marak/Faker.js/).
+For a complete list of methods that you can use with the **faker** object, refer to [Faker library](https://github.com/faker-js/faker).
 
 <br />
 
